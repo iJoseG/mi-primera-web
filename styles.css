@@ -5,6 +5,7 @@ h3 {
     padding: 20px;
     border: 2px solid black;
     margin: 10px;
+    text-align: center;
     /* font-size: 36px; */
 }
 
@@ -47,14 +48,27 @@ section {
 }
 
 .btn-dark {
-    background-color: rgb(190, 178, 178);
-    color: white;
+    background-color: rgb(0, 0, 0);
+    color: #7c3aed;
     padding: 10px;
     border-radius: 5px;
     margin: 10px;
 }
 
 .btn-dark:hover {
+    background-color: white;
+    color: rgb(158, 12, 12);
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    /*opacity: 0.85;*/
     background-color: white;
     color: rgb(158, 12, 12);
 }
@@ -105,18 +119,6 @@ img {
     border-radius: 12px;
     /* Esquinas redondeadas */
 }
-
-button {
-    padding: 10px 16px;
-    border: none;
-    border-radius: 8px;
-    cursor: pointer;
-}
-
-button:hover {
-    opacity: 0.85;
-}
-
 
 
 /* 1. El padre activa Flexbox para alinear columnas */
@@ -218,4 +220,129 @@ body.modo-claro footer {
     background-color: #16a34a;
     color: white;
     grid-column: span 4;
+}
+
+/*
+ -- -- -- TARJETA.HTML -- -- --
+*/
+.tarjeta main {
+    flex: initial;
+    /* Resetea el flex: 3 heredado */
+}
+
+.pagina-tarjeta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.tarjeta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /*background-color: #1e1e2e;*/
+    border-radius: 16px;
+    padding: 32px;
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjeta:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 32px rgba(124, 58, 237, 0.4);
+}
+
+.tarjeta ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+}
+
+.tarjeta li {
+    background-color: #7c3aed;
+    color: white;
+    padding: 4px 14px;
+    border-radius: 32px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    /*
+    font-size: 0.9rem;
+    */
+}
+
+.tarjeta li:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 32px rgba(124, 58, 237, 0.9);
+}
+
+.contenedor-botones-tarjeta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+}
+
+
+/* Cuando la pantalla es grande (≥768px) */
+@media (min-width: 768px) {
+    .tarjeta {
+        /*width: 500px;*/
+        /* Ancho fijo en escritorio */
+        /* Puedes cambiar la dirección, agregar padding extra, etc. */
+        padding: 48px;
+    }
+}
+
+#img-perfil {
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #7c3aed;
+
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#img-perfil:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 32px rgba(124, 58, 237, 0.9);
+}
+
+.tarjeta .github,
+.tarjeta .contact,
+.tarjeta .btn-dark,
+.tar-personal {
+    background-color: rgb(0, 0, 0);
+    color: #7c3aed;
+    padding: 10px 20px;
+    margin: 10px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+
+.tarjeta .github a,
+.tarjeta .contact a,
+.tar-personal a {
+    color: #7c3aed;
+    /* El <a> dentro hereda el color */
+    text-decoration: none;
+    /* Sin subrayado */
+
+}
+
+.tarjeta .contact:hover,
+.tarjeta .github:hover,
+.tarjeta .btn-dark:hover,
+.tar-personal:hover {
+    background-color: white;
+    color: #7c3aed;
+
+    transform: scale(1.02);
+    box-shadow: 0 8px 32px rgba(124, 58, 237, 0.9);
 }
