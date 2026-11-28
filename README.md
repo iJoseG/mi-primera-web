@@ -13,3 +13,10 @@ Proyecto de práctica para aprender los fundamentos del desarrollo web con **HTM
 ## Autor
 
 **José Guerra** — [@iJoseG](https://github.com/iJoseG)
+
+
+## Preview en vivo
+
+- [https://ijoseg.github.io/mi-primera-web/](https://ijoseg.github.io/mi-primera-web/)
+
+
