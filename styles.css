@@ -264,6 +264,7 @@ body.modo-claro footer {
     box-shadow: 0 8px 32px rgba(124, 58, 237, 0.4);
 }
 
+#listas ol,
 .tarjeta ul {
     list-style: none;
     padding: 0;
@@ -273,6 +274,7 @@ body.modo-claro footer {
     justify-content: center;
 }
 
+#listas ol li,
 .tarjeta li {
     background-color: #7c3aed;
     color: white;
@@ -284,6 +286,7 @@ body.modo-claro footer {
     */
 }
 
+#listas ol li:hover,
 .tarjeta li:hover {
     transform: scale(1.02);
     box-shadow: 0 8px 32px rgba(124, 58, 237, 0.9);
