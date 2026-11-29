@@ -339,10 +339,22 @@ body.modo-claro footer {
 .tarjeta .contact:hover,
 .tarjeta .github:hover,
 .tarjeta .btn-dark:hover,
-.tar-personal:hover {
+.tar-personal:hover,
+.btn-link:hover {
     background-color: white;
     color: #7c3aed;
 
     transform: scale(1.02);
     box-shadow: 0 8px 32px rgba(124, 58, 237, 0.9);
+}
+
+.btn-link {
+    background-color: rgb(0, 0, 0);
+    color: #7c3aed;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 5px;
+    transition: transform 0.2s, box-shadow 0.2s;
+
 }
