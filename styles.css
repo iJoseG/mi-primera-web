@@ -365,3 +365,9 @@ body.modo-claro footer {
     border-radius: 5px;
     transition: transform 0.2s, box-shadow 0.2s;
 }
+
+.g-botones {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
