@@ -15,13 +15,13 @@
         <h2>iJoseG</h2>
         <nav>
             <ul>
-                <li><a href="#botones">Button</a></li>
-                <li><a href="#enlaces">Enlaces</a></li>
-                <li><a href="#imagenes">Imagenes</a></li>
-                <li><a href="#listas">Lista</a></li>
-                <li><a href="#formulario">Formulario</a></li>
-                <li><a href="#tablas">Tabla</a></li>
-                <li><a href="perfil.html">Sobre mi</a></li>
+                <li><a class="btn-link" href="#botones">Button</a></li>
+                <li><a class="btn-link" href="#enlaces">Enlaces</a></li>
+                <li><a class="btn-link" href="#imagenes">Imagenes</a></li>
+                <li><a class="btn-link" href="#listas">Lista</a></li>
+                <li><a class="btn-link" href="#formulario">Formulario</a></li>
+                <li><a class="btn-link" href="#tablas">Tabla</a></li>
+                <li><a class="btn-link" href="perfil.html">Sobre mi</a></li>
             </ul>
         </nav>
     </header>
@@ -37,8 +37,10 @@
 
             <section id="botones">
                 <h2>Botones </h2>
-                <button onclick="alert('¡Funciona!')">Haz clic aquí</button>
-                <button class="btn-dark">Dark Sunday</button>
+                <div class="g-botones">
+                    <button onclick="alert('¡Funciona!')">Haz clic aquí</button>
+                    <button class="btn-dark">Dark Sunday</button>
+                </div>
             </section>
 
             <section id="enlaces">
@@ -172,9 +174,9 @@
         </main>
 
         <aside>
-            <a href="https://github.com/iJoseG" target="_blank" rel="noopener noreferrer">GITHUB</a>
-            <a href="calc.html">Calculadora web</a>
-            <button class="tar-personal"><a href="tarjeta.html">Tarjeta</a></button>
+            <a class="btn-link" href="https://github.com/iJoseG" target="_blank" rel="noopener noreferrer">Mi Github</a>
+            <a class="btn-link" href="calc.html">Calculadora web</a>
+            <a class="btn-link" href="tarjeta.html">Tarjeta Personal</a>
         </aside>
     </div>
     <footer>
